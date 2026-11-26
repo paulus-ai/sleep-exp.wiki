@@ -67,13 +67,13 @@
 <h2>Phase 3 — Conditions</h2>
 <p>All runs use the same LoRA rank, learning rate, and step budget. At least 3 seeds each.</p>
 
-# | Condition | Purpose
--- | -- | --
-A | Base model, no new information | Floor
-B | Base model, facts in the prompt (ICL) | Strong baseline — the one to beat
-C | Raw-transcript LoRA fine-tuning | Naive baseline
-D | Consolidation: teacher distills facts into a fresh student LoRA, fast adapter reset | Core method
-E | D + filtered dreams | Full approximation
+| # | Condition | Purpose
+| -- | -- | --
+| A | Base model, no new information | Floor
+| B | Base model, facts in the prompt (ICL) | Strong baseline — the one to beat
+| C | Raw-transcript LoRA fine-tuning | Naive baseline
+| D | Consolidation: teacher distills facts into a fresh student LoRA, fast adapter reset | Core method
+| E | D + filtered dreams | Full approximation
 
 
 <h2>Phase 4 — Sleep approximation (core work)</h2>
